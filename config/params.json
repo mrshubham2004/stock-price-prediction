@@ -1,0 +1,21 @@
+{
+  "project": {
+    "name": "Stock Price Prediction",
+    "stock": "RELIANCE",
+    "exchange": "NSE",
+    "currency": "INR"
+  },
+  "hyperparameter_tuning": {
+    "enabled": true,
+    "cv_folds": 5,
+    "random_forest": {
+      "n_estimators": [100, 200, 300],
+      "max_depth": [5, 10, 15, null],
+      "min_samples_split": [2, 5, 10]
+    }
+  },
+  "training": {
+    "walk_forward_validation": true,
+    "n_splits": 5
+  }
+}
